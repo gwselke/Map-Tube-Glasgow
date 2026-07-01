@@ -2,7 +2,7 @@
 #
 # Author: Gisbert W. Selke, TapirSoft Selke & Selke GbR.
 #
-# Copyright (C) 2015, 2025 Gisbert W. Selke. All rights reserved.
+# Copyright (C) 2015, 2025--2026 Gisbert W. Selke. All rights reserved.
 # This package is free software; you can redistribute it and/or
 # modify it under the same terms as Perl itself.
 #
@@ -14,7 +14,7 @@ use version 0.77 ( );
 use strict;
 use warnings;
 
-our $VERSION = version->declare('v0.72.4');
+our $VERSION = version->declare('v0.72.5');
 
 =encoding utf8
 
@@ -75,6 +75,16 @@ L<https://github.com/gwselke/Map-Tube-Glasgow/issues>. I will be
 notified and then you'll automatically be notified of progress on your
 bug when (and if) I make changes.
 
+=head1 CONTRIBUTING
+
+The Perl code as such is fairly trivial (which does not imply free of bugs), so there
+is probably little opportunity to contribute interesting things. However, the tube lines
+and stations will probably evolve. I would be grateful to be informed about any such changes
+(or, indeed, of errors of mine). The best way to contribute is to create an issue and to
+list any updated line and station information in plain UTF-8 text, or to attach this
+information in a plain text file. Do not change the XML file, since this is mechanically
+generated from a different, internal file format.
+
 =head1 AUTHOR
 
 Gisbert W. Selke, TapirSoft Selke & Selke GbR.
@@ -88,7 +98,7 @@ it under the same terms as Perl itself.
 
 =head1 SEE ALSO
 
-L<Map::Tube>, L<Map::Tube::GraphViz>.
+L<Map::Tube>, L<Map::Tube::GraphViz>, L<Map::Tube::CLI>.
 
 =cut
 
